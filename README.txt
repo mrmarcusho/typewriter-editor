@@ -12,8 +12,8 @@ note is the README I submitted with the assignment)
    Context:
    I completed this project individually for CS 15 (Data Structures) at
    Tufts University in Spring 2026, in about 15 hours. The original
-   assignment description belongs to the course staff, so it is not
-   posted here; I am happy to provide it on request.
+   assignment description is included in this folder as
+   "Assignment description.pdf".
 
    What the course staff provided ("Starter code" folder):
    - TextUI.h and TextUI.o: the TextUI class, which draws the editor on
