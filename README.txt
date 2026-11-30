@@ -15,7 +15,7 @@ note is the README I submitted with the assignment)
    assignment description is included in this folder as
    "Assignment description.pdf".
 
-   What the course staff provided ("Starter code" folder):
+   What the course staff provided ("typewriter_startercode" folder):
    - TextUI.h and TextUI.o: the TextUI class, which draws the editor on
      the screen and reads key presses. Staff gave us only the header and
      a pre-compiled TextUI.o, never the source code, so the TextUI
@@ -26,7 +26,7 @@ note is the README I submitted with the assignment)
      that only ran on the course server: a reference implementation and
      a "keylogger" program for recording keystrokes.
 
-   What I wrote ("My finished code" folder):
+   What I wrote ("typewriter_mycode" folder):
    - Editor.h and Editor.cpp: the editor itself, including the main
      input loop, cursor movement, saving and quitting, and undo/redo.
    - ActionStack.cpp, plus the rest of ActionStack.h: the stack that
