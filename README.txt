@@ -45,7 +45,7 @@ note is the README I submitted with the assignment)
    server.
 
    Where to start reading:
-   - Editor.cpp: the heart of the project (start with run(), then
+   - Editor.cpp: the main part of the project (start with run(), then
      undo() and redo()).
    - ActionStack.h / ActionStack.cpp: the stack data structure.
 
