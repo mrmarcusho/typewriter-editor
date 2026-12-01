@@ -6,49 +6,6 @@
 *
 *********************************************************/
 
-NOTE FOR REVIEWERS (added for my application; everything below this
-note is the README I submitted with the assignment)
-
-   Context:
-   I completed this project individually for CS 15 (Data Structures) at
-   Tufts University in Spring 2026, in about 15 hours. The original
-   assignment description is included in this folder as
-   "Assignment description.pdf".
-
-   What the course staff provided ("typewriter_startercode" folder):
-   - TextUI.h and TextUI.o: the TextUI class, which draws the editor on
-     the screen and reads key presses. Staff gave us only the header and
-     a pre-compiled TextUI.o, never the source code, so the TextUI
-     implementation is not in this folder.
-   - A partially complete ActionStack.h containing the Action struct and
-     the list of public stack functions.
-   - Test text files (threelonglines.text is included) and testing tools
-     that only ran on the course server: a reference implementation and
-     a "keylogger" program for recording keystrokes.
-
-   What I wrote ("typewriter_mycode" folder):
-   - Editor.h and Editor.cpp: the editor itself, including the main
-     input loop, cursor movement, saving and quitting, and undo/redo.
-   - ActionStack.cpp, plus the rest of ActionStack.h: the stack that
-     undo and redo are built on.
-   - main.cpp, the Makefile, and unit_tests.h (unit tests for the stack).
-   - This README.
-
-   Why the code will not run on your computer:
-   The program was written, compiled and tested on the Tufts CS
-   department's Linux server. It depends on TextUI.o, the pre-compiled
-   file the course provided for that server, which is not included here.
-   Without it, the program cannot be built, and it will not build or run
-   as-is on Mac, Windows, or other Linux computers. The code is included
-   for reading. Likewise, "make unit_test" and the unit_test command
-   mentioned below rely on a testing tool that exists only on the course
-   server.
-
-   Where to start reading:
-   - Editor.cpp: the main part of the project (start with run(), then
-     undo() and redo()).
-   - ActionStack.h / ActionStack.cpp: the stack data structure.
-
 A) Title and Name:
    Project 2: Typewriter
    By: Marcus Ho
